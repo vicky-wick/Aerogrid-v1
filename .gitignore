@@ -1,0 +1,11 @@
+node_modules
+dist
+*.tsbuildinfo
+.env
+.env.*
+.vercel
+.netlify
+.claude/
+pitstop/
+*.log
+.DS_Store
